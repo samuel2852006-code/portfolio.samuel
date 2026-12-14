@@ -1,0 +1,152 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #101B35;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+header h1{
+    background-color: #101B35;
+    color: rgb(34, 158, 207);
+}
+/* Navigation */
+nav{
+    display: flex;
+    gap: 15px;
+    background-color: rgb(94, 96, 124);
+    padding: 12px;
+    border-radius: 10px;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+}
+nav a:hover{
+    background-color: blue;
+    border-radius: 10px;
+}
+/*home*/
+.Home{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 70px 60px;
+}
+
+.content {
+    width: 60%;
+}
+
+.content h1 {
+    font-size: 45px;
+    color: cyan;
+}
+
+.content h2 {
+    margin-top: 20px;
+    font-size: 28px;
+}
+
+.content p {
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+/* Profile */
+
+.Home {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px;
+    gap: 40px;
+}
+
+.content {
+    flex: 1;
+    text-align: left;
+}
+
+.profile {
+    margin-left: auto;
+    flex-shrink: 0;
+}
+
+.profile img {
+    width: 250px;
+    height: 300px;
+    object-fit: cover;
+    border: 3px solid cyan;
+    border-radius: 20px;
+}
+
+detils{
+    background-color: #101B35;
+    justify-content: space-between;
+    align-content: center;
+    padding: 20px 40px;
+
+}
+.code:hover{
+    background-color: blue;
+    border-radius: 1px;
+}
+
+.skill-box{
+    background: #2e0707;
+}
+
+.skills {
+    text-align: center;
+    padding: 50px;
+}
+
+.skills h1 {
+    color: cyan;
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+
+.skills-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.skill-box {
+    background-color: #243657;
+    width: 130px;
+    padding: 20px;
+    border-radius: 12px;
+    color: white;
+    transition: 0.3s;
+}
+
+.skill-box img {
+    width: 60px;
+    height: 60px;
+}
+
+.skill-box h3 {
+    font-size: 15px;
+    margin-top: 12px;
+}
+
+.skill-box:hover {
+    transform: translateY(-8px);
+    background-color: #164E63;
+}
